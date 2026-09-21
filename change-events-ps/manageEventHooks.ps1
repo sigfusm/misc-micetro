@@ -53,7 +53,7 @@ foreach ($object in $objectWithEventHooks) {
             )
             saveComment = ""
     } | ConvertTo-Json -Depth 4
-    write-host "Installing event hook for $object"
+    write-host "Removing event hook for $object"
     Invoke-RestMethod -Method Post -Uri $uri -Headers $headers -Body $body
 }
 
